@@ -1,0 +1,4 @@
+Nova Automotive Group
+Product: 800V SiC Inverter Controller (NOV-INV-800)
+PPAP Level 3 Status: In Progress
+Vacuum Reflow CAPA: CAPA-2026-202

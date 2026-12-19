@@ -1,0 +1,5 @@
+Apex Aerospace Systems
+Product: Flight Control Computer v3 (APX-FCC-300)
+Revision: Rev C
+Standard: AS9100D / DO-254
+Operating Temp: -55C to +85C
